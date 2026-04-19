@@ -1,0 +1,107 @@
+<html>
+  <head>
+    <title>bootstrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link href="style1.css" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div class="row">
+  <div class="col-1">
+    <div class="card" style="width: 18rem;">
+  <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+  </div>
+  <div class="col-2"> <div class="card" style="width: 18rem;">
+  <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+  <div class="col-3"> <div class="card" style="width: 18rem;">
+  <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+  <div class="col-4"> <div class="card" style="width: 18rem;">
+  <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+  <div class="col-5"> <div class="card" style="width: 18rem;">
+  <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+  <div class="col-6"> <div class="card" style="width: 18rem;">
+  <img src="data:image/webp;base64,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" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+</div>
+  </body>
+</html>
